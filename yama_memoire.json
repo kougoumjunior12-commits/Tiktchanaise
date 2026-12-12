@@ -1,0 +1,547 @@
+{
+  "jour_securite": 1,
+  "niveau": "Débutant",
+  "lecons_validees": [],
+  "historique": [
+    {
+      "id": "init-1795386031118",
+      "role": "yama",
+      "text": "Nouvelle session ouverte, Roi. Vous êtes au Jour 1 (Débutant). Quel est notre objectif maintenant ?",
+      "timestamp": "2026-11-22T22:20:31.118Z",
+      "mode": "general"
+    },
+    {
+      "id": "roi-1795425391023",
+      "role": "roi",
+      "text": "Bonjour",
+      "timestamp": "2026-11-23T09:16:31.023Z",
+      "mode": "general"
+    },
+    {
+      "id": "yama-1795425400252",
+      "role": "yama",
+      "text": "Bonjour Roi ! Je suis là, prêt et loyal. Comment puis-je t'aider aujourd'hui ? On attaque un projet, du code, ou notre première leçon de cybersécurité ?",
+      "timestamp": "2026-11-23T09:16:40.251Z",
+      "mode": "general"
+    },
+    {
+      "id": "roi-1795425450440",
+      "role": "roi",
+      "text": "Qu'est-ce ce qui ce passe au  USA aujourd'hui",
+      "timestamp": "2026-11-23T09:17:30.440Z",
+      "mode": "general"
+    },
+    {
+      "id": "yama-1795425456119",
+      "role": "yama",
+      "text": "Roi, je dois être honnête avec toi : je n'ai pas accès à internet ni aux actualités en temps réel. Je ne peux donc pas savoir ce qui se passe aux États-Unis aujourd'hui.\n\nPour les nouvelles du jour, le mieux est de consulter un site d'information fiable ou la radio.\n\nDe mon côté, je suis prêt si tu veux qu'on avance sur tes projets, du code, ou ta première leçon de cybersécurité. Qu'est-ce qu'on fait ?",
+      "timestamp": "2026-11-23T09:17:36.118Z",
+      "mode": "general"
+    }
+  ],
+  "notes_projets": [
+    {
+      "id": "note-yama-shop-sec",
+      "titre": "Checklist sécurité initiale — Yama Shop",
+      "categorie": "Yama Shop",
+      "contenu": "1. Forcer HTTPS (HSTS) sur tout le domaine.\n2. Valider et échapper toutes les entrées formulaires côté serveur.\n3. Protéger les cookies de session (HttpOnly, Secure, SameSite=Lax).\n4. Mettre en place des sauvegardes automatiques chiffrées.",
+      "date": "2026-11-22T21:21:39.894Z"
+    }
+  ],
+  "lecons_cache": {},
+  "examens": [
+    {
+      "id": "exam-deb-1",
+      "titre": "Contrôle Fondamentaux : Mots de passe, HTTPS & Phishing",
+      "date": "2026-11-27",
+      "heure": "18:00",
+      "niveau": "Débutant",
+      "sujets": "Gestionnaires de mots de passe, vérification TLS/HTTPS, détection de liens piégés.",
+      "statut": "planifie"
+    },
+    {
+      "id": "exam-deb-2",
+      "titre": "Bilan Palier Débutant : Protection E-Commerce (Yama Shop)",
+      "date": "2026-12-06",
+      "heure": "19:00",
+      "niveau": "Débutant",
+      "sujets": "Sécurité des formulaires HTTP, cookies de session, hygiène Wi-Fi et téléphone.",
+      "statut": "planifie"
+    },
+    {
+      "id": "exam-inter-1",
+      "titre": "Examen Défense Web : XSS, SQLi & CSRF",
+      "date": "2026-12-20",
+      "heure": "18:30",
+      "niveau": "Intermédiaire",
+      "sujets": "Validation côté serveur, requêtes préparées, jetons anti-CSRF, durcissement pare-feu.",
+      "statut": "planifie"
+    },
+    {
+      "id": "exam-pro-1",
+      "titre": "Certification Interne Pro : Audit Défensif & Réponse Incident",
+      "date": "2027-01-06",
+      "heure": "20:00",
+      "niveau": "Pro",
+      "sujets": "Analyse de journaux, détection d’intrusion, confinement et plan de reprise.",
+      "statut": "planifie"
+    }
+  ],
+  "director": {
+    "requests": [
+      {
+        "id": "req-payments-204",
+        "module": "YAMA_PAYMENTS",
+        "target_id": 204,
+        "action": "wallet_transfer",
+        "description": "Autoriser le transfert de règlement fournisseur (250 000 FCFA) depuis YAMA_WALLET.",
+        "requestedBy": "YAMA_PAYMENTS",
+        "payload": {
+          "montant": 250000,
+          "devise": "XAF",
+          "destinataire": "Fournisseur Officiel"
+        },
+        "status": "pending",
+        "createdAt": "2026-11-22T22:55:02.924Z",
+        "decidedBy": null,
+        "decidedAt": null
+      },
+      {
+        "id": "req-sec-12",
+        "module": "YAMA_SUPER_SECURITY",
+        "target_id": 12,
+        "action": "security_configuration",
+        "description": "Activer le verrouillage strict des jetons API et rotation des clés sur YAMA_SHOP.",
+        "requestedBy": "YAMA_SUPER_SECURITY",
+        "payload": {
+          "hsts": true,
+          "strictTokens": true
+        },
+        "status": "pending",
+        "createdAt": "2026-11-22T22:55:02.924Z",
+        "decidedBy": null,
+        "decidedAt": null
+      },
+      {
+        "id": "req-auto-1",
+        "module": "YAMA_AUTO",
+        "target_id": 1,
+        "action": "vehicle_command",
+        "description": "Autoriser la session de diagnostic télémétrique lecture seule sur le pont série.",
+        "requestedBy": "YAMA_AUTO",
+        "payload": {
+          "mode": "read_only_obd2"
+        },
+        "status": "pending",
+        "createdAt": "2026-11-22T22:55:02.924Z",
+        "decidedBy": null,
+        "decidedAt": null
+      }
+    ],
+    "decisions": [
+      {
+        "id": 1,
+        "director_id": 1,
+        "module": "YAMA_ADMIN",
+        "target_id": 1,
+        "action": "SET_GLOBAL_COMMISSION",
+        "description": "SET_GLOBAL_COMMISSION (payment_settings #1) · {\"rate\":20}",
+        "created_at": "2026-11-23T14:13:57.813Z"
+      }
+    ],
+    "shops": [
+      {
+        "id": 1,
+        "name": "YAMA SHOP — Boutique Principale",
+        "owner_id": 101,
+        "owner_name": "Kougoum Junior (Vendeur)",
+        "category": "E-Commerce & Tech",
+        "status": "pending",
+        "created_at": "2026-11-22T22:55:02.924Z"
+      },
+      {
+        "id": 2,
+        "name": "YAMA MARKET — Accessoires Pro",
+        "owner_id": 102,
+        "owner_name": "Atelier Yama",
+        "category": "Électronique & Sécurité",
+        "status": "pending",
+        "created_at": "2026-11-22T22:55:02.924Z"
+      }
+    ],
+    "notifications": [],
+    "admins": [
+      {
+        "id": 10,
+        "name": "Admin Opérations — Yama Shop",
+        "email": "ops.admin@yama-shop.local",
+        "role": "admin",
+        "status": "active",
+        "created_at": "2026-11-23T13:09:03.630Z",
+        "suspended_at": null,
+        "suspended_by": null
+      },
+      {
+        "id": 11,
+        "name": "Admin Modération — Yama Market",
+        "email": "moderation.admin@yama-market.local",
+        "role": "admin",
+        "status": "active",
+        "created_at": "2026-11-23T13:09:03.630Z",
+        "suspended_at": null,
+        "suspended_by": null
+      }
+    ]
+  },
+  "security": {
+    "alerts": [],
+    "login_events": [],
+    "account_locks": []
+  },
+  "universe": {
+    "robotics_logs": [],
+    "last_sync_at": null,
+    "sync_count": 0,
+    "connected_devices": [
+      {
+        "id": 1,
+        "user_id": 1,
+        "device_name": "Smartphone Android Chrome (Roi)",
+        "device_type": "phone",
+        "device_identifier": "android-chrome-mobile",
+        "permission_status": "authorized",
+        "last_seen": "2026-11-23T11:26:44.767Z",
+        "created_at": "2026-11-23T11:26:44.767Z"
+      },
+      {
+        "id": 2,
+        "user_id": 1,
+        "device_name": "Module Véhicule / Contrôleur OBD-II",
+        "device_type": "car",
+        "device_identifier": "yama-auto-obd2",
+        "permission_status": "pending",
+        "last_seen": null,
+        "created_at": "2026-11-23T11:26:44.767Z"
+      }
+    ],
+    "memories": [
+      {
+        "id": 1,
+        "user_id": 1,
+        "memory_key": "projet_principal",
+        "memory_value": "YAMA SHOP — plateforme e-commerce sécurisée du Roi.",
+        "approved": 1,
+        "created_at": "2026-11-23T11:26:44.767Z",
+        "updated_at": "2026-11-23T11:26:44.767Z"
+      },
+      {
+        "id": 2,
+        "user_id": 1,
+        "memory_key": "priorite_securite",
+        "memory_value": "Validation stricte des actions sensibles par YAMA MODE DIRECTEUR.",
+        "approved": 1,
+        "created_at": "2026-11-23T11:26:44.767Z",
+        "updated_at": "2026-11-23T11:26:44.767Z"
+      }
+    ],
+    "security_events": [
+      {
+        "id": 1,
+        "user_id": 1,
+        "event_type": "DIRECTOR_POLICY_INIT",
+        "description": "Gouvernance YAMA MODE DIRECTEUR et journalisation robotique initialisées.",
+        "severity": "info",
+        "created_at": "2026-11-23T11:26:44.767Z"
+      }
+    ],
+    "integrations": [
+      {
+        "id": 1,
+        "user_id": 1,
+        "provider": "YAMA_SHOP_BRIDGE",
+        "status": "connected",
+        "permissions": "sync_shops,approve_shops,notifications",
+        "created_at": "2026-11-23T11:26:44.767Z"
+      },
+      {
+        "id": 2,
+        "user_id": 1,
+        "provider": "TERMUX_LOCAL_SERIAL",
+        "status": "pending",
+        "permissions": "serial_port_read,local_audio",
+        "created_at": "2026-11-23T11:26:44.767Z"
+      }
+    ]
+  },
+  "strategy_dashboard": {
+    "tendanceGolfe": "neutre",
+    "tendanceHk": "neutre",
+    "notesRoi": "",
+    "updatedAt": "2026-11-23T13:58:01.203Z"
+  },
+  "finance": {
+    "settings": {
+      "id": 1,
+      "rate": 15
+    },
+    "commission_account": {
+      "id": 1,
+      "currency": "MAD",
+      "balance_cents": 0
+    },
+    "seller_commissions": [],
+    "payments": [],
+    "ledger": []
+  },
+  "authority": {
+    "users": [
+      {
+        "id": "3",
+        "name": "Administrateur Principal (YAMA)",
+        "email": "admin@yama-universe.local",
+        "yama_role": "primary_admin",
+        "updated_at": "2026-11-23T14:32:12.481Z"
+      },
+      {
+        "id": "1",
+        "name": "Kougoum Junior (Roi)",
+        "email": "roiyama4@gmail.com",
+        "yama_role": "director",
+        "updated_at": "2026-12-06T15:49:29.876Z"
+      },
+      {
+        "id": "2",
+        "name": "Utilisateur Standard",
+        "email": "utilisateur@yama.local",
+        "yama_role": "customer",
+        "updated_at": "2026-11-23T14:32:12.481Z"
+      }
+    ],
+    "logs": [
+      {
+        "id": 1,
+        "user_id": "1",
+        "action": "ROLE_CHANGE:director->director",
+        "performed_by": "3",
+        "created_at": "2026-12-06T15:49:29.876Z"
+      }
+    ]
+  },
+  "yama_settings": [
+    {
+      "key": "app_mode",
+      "label": "Mode de fonctionnement YAMA",
+      "value": "production_guard",
+      "updated_at": "2026-11-23T14:34:57.657Z",
+      "updated_by": "1"
+    },
+    {
+      "key": "shop_currency",
+      "label": "Devise principale YAMA SHOP",
+      "value": "MAD",
+      "updated_at": "2026-11-23T14:34:57.651Z",
+      "updated_by": "1"
+    },
+    {
+      "key": "director_approval_required",
+      "label": "Validation Directeur obligatoire (actions sensibles)",
+      "value": "true",
+      "updated_at": "2026-11-23T14:34:57.651Z",
+      "updated_by": "1"
+    }
+  ],
+  "professor": {
+    "matiere_active": "ia",
+    "niveau_actif": "Débutant",
+    "courses": [
+      {
+        "id": "course-ia-deb",
+        "subject": "ia",
+        "level": "Débutant",
+        "titre": "Fondamentaux de l’Intelligence Artificielle & Machine Learning",
+        "objectif": "Comprendre comment apprennent les modèles, distinguer IA supervisée, non supervisée et LLM.",
+        "modules": [
+          "Données, features et étiquettes",
+          "Régression, classification et évaluation",
+          "Réseaux de neurones et modèles de langage (LLM)"
+        ],
+        "created_at": "2026-12-06T15:49:29.876Z"
+      },
+      {
+        "id": "course-bigdata-deb",
+        "subject": "bigdata",
+        "level": "Débutant",
+        "titre": "Principes du Big Data : Volume, Vélocité & Pipelines",
+        "objectif": "Maîtriser la collecte, le stockage distribué et l’analyse de données massives.",
+        "modules": [
+          "Les 5 V du Big Data",
+          "Data Lake vs Data Warehouse",
+          "Introduction à SQL analytique et Spark"
+        ],
+        "created_at": "2026-12-06T15:49:29.876Z"
+      },
+      {
+        "id": "course-cyber-deb",
+        "subject": "cyber",
+        "level": "Débutant",
+        "titre": "Cybersécurité Défensive : Hygiène, HTTPS & Protection Web",
+        "objectif": "Protéger ses comptes, serveurs et applications web contre les menaces courantes.",
+        "modules": [
+          "Authentification forte et hachage sécurisé",
+          "Chiffrement TLS/HTTPS et en-têtes de sécurité",
+          "Prévention XSS, SQLi et ingénierie sociale"
+        ],
+        "created_at": "2026-12-06T15:49:29.876Z"
+      },
+      {
+        "id": "course-python-deb",
+        "subject": "python",
+        "level": "Débutant",
+        "titre": "Programmation Python Professionnelle & Automatisation",
+        "objectif": "Écrire des scripts Python propres, modulaires et utiles pour l’analyse et l’automatisation.",
+        "modules": [
+          "Variables, structures de données (list, dict) et fonctions",
+          "Manipulation de fichiers JSON/CSV et gestion des erreurs",
+          "Requêtes API et bonnes pratiques de test"
+        ],
+        "created_at": "2026-12-06T15:49:29.876Z"
+      },
+      {
+        "id": "course-marches-deb",
+        "subject": "marches",
+        "level": "Débutant",
+        "titre": "Comprendre les Marchés Financiers : Actions, Obligations & Indices",
+        "objectif": "Lire un carnet d’ordres, comprendre la liquidité, la volatilité et la gestion du risque.",
+        "modules": [
+          "Acteurs et microstructure des marchés (Golfe, Asie, Europe, US)",
+          "Indices majeurs (TASI, Hang Seng, S&P 500) et corrélations",
+          "Gestion du risque, taille de position et diversification"
+        ],
+        "created_at": "2026-12-06T15:49:29.876Z"
+      },
+      {
+        "id": "course-economie-deb",
+        "subject": "economie",
+        "level": "Débutant",
+        "titre": "Macroéconomie & Principes d’Investissement Durable",
+        "objectif": "Relier taux directeurs, inflation, flux de capitaux et allocation d’actifs à long terme.",
+        "modules": [
+          "Inflation, banques centrales et coût du capital",
+          "Analyse fondamentale d’une entreprise et flux de trésorerie",
+          "Construction d’une stratégie patrimoniale disciplinée"
+        ],
+        "created_at": "2026-12-06T15:49:29.876Z"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "lesson-ia-1",
+        "subject": "ia",
+        "level": "Débutant",
+        "titre": "Comment un modèle d’IA apprend à partir d’exemples",
+        "structure_cours": [
+          "1. Jeu de données et étiquettes",
+          "2. Fonction de perte et ajustement",
+          "3. Séparation Entraînement / Test"
+        ],
+        "explication_simple": "Imaginez que vous apprenez à reconnaître des factures fiables. On vous montre 1 000 exemples annotés : vous repérez des motifs, puis vous testez votre précision sur de nouvelles factures jamais vues. En IA, le modèle ajuste ses poids internes pour réduire l’erreur sur les données d’entraînement tout en évitant le par-cœur (surapprentissage).",
+        "exemple_concret": "Un classificateur qui détecte les avis authentiques vs spam analyse la fréquence de certains termes, la longueur et la cohérence temporelle pour prédire une probabilité entre 0 et 1.",
+        "exercice": "Pourquoi sépare-t-on toujours un jeu de données en ensemble d’entraînement (train) et ensemble de test (test) avant d’évaluer un modèle IA ?",
+        "indice": "Pensez à la différence entre apprendre par cœur un exercice et savoir résoudre un nouvel examen.",
+        "completed": false,
+        "created_at": "2026-12-06T15:49:29.876Z"
+      },
+      {
+        "id": "lesson-python-1",
+        "subject": "python",
+        "level": "Débutant",
+        "titre": "Dictionnaires et listes pour structurer des données réelles",
+        "structure_cours": [
+          "1. Listes ordonnées et itérations",
+          "2. Dictionnaires clé-valeur",
+          "3. Accès sécurisé avec dict.get()"
+        ],
+        "explication_simple": "Une liste garde des éléments ordonnés, tandis qu’un dictionnaire associe une clé unique à une valeur. En combinant une liste de dictionnaires, vous modélisez facilement des fiches élèves, des relevés capteurs ou des séries financières avec un accès instantané par clé.",
+        "exemple_concret": "notes = [{\"matiere\": \"IA\", \"score\": 88}, {\"matiere\": \"Python\", \"score\": 94}]\nmoyenne = sum(n[\"score\"] for n in notes) / len(notes)",
+        "exercice": "À quoi sert la méthode dict.get(\"cle\", 0) par rapport à dict[\"cle\"] en Python lorsqu’une clé peut être absente ?",
+        "indice": "Que se passe-t-il si la clé n’existe pas dans le dictionnaire ?",
+        "completed": false,
+        "created_at": "2026-12-06T15:49:29.876Z"
+      },
+      {
+        "id": "lesson-marches-1",
+        "subject": "marches",
+        "level": "Débutant",
+        "titre": "Risque, Rendement et Liquidité sur les marchés financiers",
+        "structure_cours": [
+          "1. Liquidité et écart achat/vente (spread)",
+          "2. Volatilité et horizon temporel",
+          "3. Diversification et gestion du risque"
+        ],
+        "explication_simple": "La liquidité mesure la facilité d’acheter ou vendre un actif sans faire bouger son prix. Le rendement potentiel rémunère le risque accepté : plus un actif fluctue (volatilité), plus le dimensionnement du risque et l’horizon temporel doivent être maîtrisés.",
+        "exemple_concret": "Comparer un indice très liquide comme le S&P 500 ou le Hang Seng avec une petite capitalisation peu échangée où l’écart achat/vente (spread) est large.",
+        "exercice": "Si un portefeuille risque 2 % de son capital par position et diversifie sur des actifs peu corrélés, quel est l’impact principal sur la survie du capital lors d’une baisse de marché ?",
+        "indice": "Réfléchissez au risque de perte maximale (drawdown).",
+        "completed": false,
+        "created_at": "2026-12-06T15:49:29.876Z"
+      }
+    ],
+    "exercise_history": [],
+    "exam_results": [],
+    "library": [
+      {
+        "id": "lib-ia-llm",
+        "subject": "ia",
+        "level": "Débutant",
+        "titre": "Fiche : Apprentissage Supervisé vs Non Supervisé",
+        "resume": "Supervisé : données étiquetées (ex: prédire un prix ou classer un email). Non supervisé : données sans étiquettes pour découvrir des groupes (clustering) ou réduire la dimensionnalité. Toujours valider sur un jeu de test indépendant.",
+        "points_cles": [
+          "ML Supervisé",
+          "Train / Test Split",
+          "Généralisation"
+        ],
+        "created_at": "2026-12-06T15:49:29.876Z"
+      },
+      {
+        "id": "lib-bigdata-5v",
+        "subject": "bigdata",
+        "level": "Débutant",
+        "titre": "Fiche : Les 5 V du Big Data",
+        "resume": "Volume (quantité massive), Vélocité (vitesse d’arrivée en temps réel), Variété (structuré, JSON, logs, vidéo), Véracité (qualité et fiabilité des sources), Valeur (décisions concrètes extraites des données).",
+        "points_cles": [
+          "Volume & Vélocité",
+          "Pipelines ETL",
+          "Qualité des données"
+        ],
+        "created_at": "2026-12-06T15:49:29.876Z"
+      },
+      {
+        "id": "lib-python-patterns",
+        "subject": "python",
+        "level": "Intermédiaire",
+        "titre": "Fiche : Compréhensions de listes et gestion d’exceptions",
+        "resume": "Utiliser [x * 2 for x in items if x > 0] pour des transformations lisibles, et try/except ValueError pour sécuriser les conversions sans masquer les erreurs critiques.",
+        "points_cles": [
+          "List Comprehension",
+          "try / except",
+          "Clean Code"
+        ],
+        "created_at": "2026-12-06T15:49:29.876Z"
+      },
+      {
+        "id": "lib-economie-taux",
+        "subject": "economie",
+        "level": "Intermédiaire",
+        "titre": "Fiche : Taux directeurs, Inflation et Valorisation",
+        "resume": "Lorsque les banques centrales relèvent les taux pour freiner l’inflation, le coût du crédit augmente et les flux de trésorerie futurs des actifs risqués sont actualisés à un taux plus élevé.",
+        "points_cles": [
+          "Banques centrales",
+          "Inflation",
+          "Actualisation"
+        ],
+        "created_at": "2026-12-06T15:49:29.876Z"
+      }
+    ],
+    "voice_sessions_count": 0
+  }
+}

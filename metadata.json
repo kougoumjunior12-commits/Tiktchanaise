@@ -1,0 +1,6 @@
+{
+  "name": "YAMA — Assistant du Roi",
+  "description": "Compagnon personnel intelligent de Kougoum Junior : voix française naturelle, formation progressive en cybersécurité défensive (Jour 1 à Pro), code et stratégie.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
